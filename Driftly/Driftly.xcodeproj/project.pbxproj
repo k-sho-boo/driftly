@@ -1,0 +1,375 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000000000000000002001 /* DriftlyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000001001 /* DriftlyApp.swift */; };
+		1A0000000000000000002002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000001002 /* AppDelegate.swift */; };
+		1A0000000000000000002003 /* FloatingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000001003 /* FloatingPanel.swift */; };
+		1A0000000000000000002004 /* PanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000001004 /* PanelController.swift */; };
+		1A0000000000000000002005 /* MemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000001005 /* MemoView.swift */; };
+		1A0000000000000000002006 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000001006 /* SettingsView.swift */; };
+		1A0000000000000000002007 /* PlainTextEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000001007 /* PlainTextEditor.swift */; };
+		1A0000000000000000002008 /* MemoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000001008 /* MemoStore.swift */; };
+		1A0000000000000000002009 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000001009 /* HotkeyManager.swift */; };
+		1A000000000000000000200A /* MenuContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000100A /* MenuContent.swift */; };
+		1A000000000000000000200B /* AppActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000100B /* AppActions.swift */; };
+		1A000000000000000000200C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000100C /* Assets.xcassets */; };
+		1A000000000000000000200E /* SettingsKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000000000000000000100E /* SettingsKeys.swift */; };
+		1A0000000000000000002100 /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 1A0000000000000000000601 /* KeyboardShortcuts */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A0000000000000000000500 /* Driftly.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Driftly.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0000000000000000001001 /* DriftlyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriftlyApp.swift; sourceTree = "<group>"; };
+		1A0000000000000000001002 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1A0000000000000000001003 /* FloatingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanel.swift; sourceTree = "<group>"; };
+		1A0000000000000000001004 /* PanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelController.swift; sourceTree = "<group>"; };
+		1A0000000000000000001005 /* MemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoView.swift; sourceTree = "<group>"; };
+		1A0000000000000000001006 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1A0000000000000000001007 /* PlainTextEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlainTextEditor.swift; sourceTree = "<group>"; };
+		1A0000000000000000001008 /* MemoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoStore.swift; sourceTree = "<group>"; };
+		1A0000000000000000001009 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		1A000000000000000000100A /* MenuContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuContent.swift; sourceTree = "<group>"; };
+		1A000000000000000000100B /* AppActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppActions.swift; sourceTree = "<group>"; };
+		1A000000000000000000100C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A000000000000000000100D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A000000000000000000100E /* SettingsKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsKeys.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000000000000000000401 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000002100 /* KeyboardShortcuts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000101 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000103 /* Sources */,
+				1A0000000000000000000108 /* Resources */,
+				1A000000000000000000100D /* Info.plist */,
+				1A0000000000000000000102 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000102 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000500 /* Driftly.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000103 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000001001 /* DriftlyApp.swift */,
+				1A0000000000000000001002 /* AppDelegate.swift */,
+				1A0000000000000000000104 /* Panel */,
+				1A0000000000000000000105 /* Views */,
+				1A0000000000000000000106 /* Model */,
+				1A0000000000000000000107 /* Hotkey */,
+				1A0000000000000000000109 /* Menu */,
+				1A000000000000000000010B /* Support */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000104 /* Panel */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000001003 /* FloatingPanel.swift */,
+				1A0000000000000000001004 /* PanelController.swift */,
+			);
+			path = Panel;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000105 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000001005 /* MemoView.swift */,
+				1A0000000000000000001006 /* SettingsView.swift */,
+				1A0000000000000000001007 /* PlainTextEditor.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000106 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000001008 /* MemoStore.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000107 /* Hotkey */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000001009 /* HotkeyManager.swift */,
+			);
+			path = Hotkey;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000108 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1A000000000000000000100C /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000109 /* Menu */ = {
+			isa = PBXGroup;
+			children = (
+				1A000000000000000000100A /* MenuContent.swift */,
+			);
+			path = Menu;
+			sourceTree = "<group>";
+		};
+		1A000000000000000000010B /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				1A000000000000000000100B /* AppActions.swift */,
+				1A000000000000000000100E /* SettingsKeys.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000000000000000000200 /* Driftly */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000000000000000000301 /* Build configuration list for PBXNativeTarget "Driftly" */;
+			buildPhases = (
+				1A0000000000000000000400 /* Sources */,
+				1A0000000000000000000401 /* Frameworks */,
+				1A0000000000000000000402 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Driftly;
+			packageProductDependencies = (
+				1A0000000000000000000601 /* KeyboardShortcuts */,
+			);
+			productName = Driftly;
+			productReference = 1A0000000000000000000500 /* Driftly.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000100 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1A0000000000000000000200 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1A0000000000000000000300 /* Build configuration list for PBXProject "Driftly" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ja,
+			);
+			mainGroup = 1A0000000000000000000101;
+			packageReferences = (
+				1A0000000000000000000600 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
+			productRefGroup = 1A0000000000000000000102 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000000000000000000200 /* Driftly */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A0000000000000000000402 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A000000000000000000200C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000000000000000000400 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000002001 /* DriftlyApp.swift in Sources */,
+				1A0000000000000000002002 /* AppDelegate.swift in Sources */,
+				1A0000000000000000002003 /* FloatingPanel.swift in Sources */,
+				1A0000000000000000002004 /* PanelController.swift in Sources */,
+				1A0000000000000000002005 /* MemoView.swift in Sources */,
+				1A0000000000000000002006 /* SettingsView.swift in Sources */,
+				1A0000000000000000002007 /* PlainTextEditor.swift in Sources */,
+				1A0000000000000000002008 /* MemoStore.swift in Sources */,
+				1A0000000000000000002009 /* HotkeyManager.swift in Sources */,
+				1A000000000000000000200A /* MenuContent.swift in Sources */,
+				1A000000000000000000200B /* AppActions.swift in Sources */,
+				1A000000000000000000200E /* SettingsKeys.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A0000000000000000000302 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000303 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1A0000000000000000000304 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Driftly;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Driftly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000305 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Driftly;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Driftly;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A0000000000000000000300 /* Build configuration list for PBXProject "Driftly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000302 /* Debug */,
+				1A0000000000000000000303 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000000000000000000301 /* Build configuration list for PBXNativeTarget "Driftly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000304 /* Debug */,
+				1A0000000000000000000305 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1A0000000000000000000600 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1A0000000000000000000601 /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1A0000000000000000000600 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1A0000000000000000000100 /* Project object */;
+}

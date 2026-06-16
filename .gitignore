@@ -1,0 +1,34 @@
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# ===== Xcode =====
+build/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode ユーザー固有データ（プロジェクト内）
+**/xcuserdata/
+**/*.xcuserdatad/
+
+# Swift Package Manager（ローカルキャッシュ／チェックアウト）
+.swiftpm/
+.build/
+Packages/
+# 注: 再現性のため Package.resolved（xcshareddata/swiftpm 配下）はコミットする
+
+# ===== 配布・ビルド成果物 =====
+dist/
+*.zip
+
+# ===== Claude Code のローカルファイル =====
+.claude/
